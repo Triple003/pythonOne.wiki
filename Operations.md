@@ -81,4 +81,4 @@ Last, and the very last (besides the footnote), we build the program:
 ```
 program.build()
 ```
-_* It is highly recommend to have some in editor or IDE to highlight your parentheses._
+_* It is highly recommend to have something in editor or IDE to highlight your parentheses._
