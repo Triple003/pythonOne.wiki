@@ -1,4 +1,5 @@
-Welcome to pythonOne wiki!
+# Welcome!
 
-Tutorials in order:<br>
+Pages in order:<br>
 [Using Variables](https://github.com/Triple003/pythonOne/wiki/Using-Variables)
+
