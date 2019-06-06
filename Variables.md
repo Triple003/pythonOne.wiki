@@ -1,4 +1,4 @@
-# Using Variables
+# Variables
 To define a local variable, use this function
 ```
 new_var(var_name, var_type, var_value)
