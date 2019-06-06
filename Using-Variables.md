@@ -59,4 +59,14 @@ Then we define a local variable and ```printit```
 new_var("a_local", str_type(), str_("sdfqwezxc"))
 printit("a_local")
 ```
-A local variable behaves like a global variable, except it can be only accessed in the function, start context manager, or event handler it is in.
+A local variable behaves like a global variable, except it can be only accessed in the function, start context manager, or event handler it is in.<br>
+Next, we change the variable and ```printit```
+```
+set_var("a_local", str_("Changed"))
+printit("a_local")
+```
+When we set a variable, we must first make sure that we have already defined the variable.<br>
+Finally we build the programL
+```
+program.build()
+```
