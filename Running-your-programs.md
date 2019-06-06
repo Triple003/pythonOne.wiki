@@ -38,4 +38,4 @@ public static void Main() {
     Console.WriteLine("Hello World!");
 }
 ```
-The ```public static void Main() {``` is generated when we call ```start()```. ```Console.WriteLine("Hello World!");``` is added when we use ```printit(str_("Hello World!"))```.
+The ```public static void Main() {``` is generated when we call ```start()```. ```Console.WriteLine("Hello World!");``` is added when we use ```printit(str_("Hello World!"))```. ```}``` is generated when we exit the ```start()``` context manager.
