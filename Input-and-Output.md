@@ -36,4 +36,23 @@ program.set_current_program()
 
 with start():
 ```
-Next, we print ```Type something``` to the console
+Next, we print ```Type something``` to the console:
+```
+printit(str_("Type something:"))
+```
+Be careful not to make this mistake:
+```
+printit("Type something:")
+```
+After this, we create a variable called ```stuff``` and set it to what the user types in:
+```
+new_var("stuff", str_type(), read_input())
+```
+Then we save ```stuff``` to the drive:
+```
+save_setting(str_("some_stuff"), "stuff")
+```
+Finally we create the output:
+```
+program.build()
+```
