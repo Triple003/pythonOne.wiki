@@ -12,11 +12,11 @@ with start():
 
 program.build()
 ```
-This program simply prints "Hello World!". We can now run it:
+This program doesn't print ```Hello World!```. Instead, it creates another program that prints ```Hello World!```. We must first run this program to create ```output.py```:
 ```
 % python example.py
 ```
-This creates a file called ```output.py```. To see the program print "Hello World!" we must run ```output.py```:
+To see the program print "Hello World!" we must run ```output.py```:
 ```
 % python output.py
 Hello World!
